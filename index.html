@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jelaba, site de présentation</title>
+<meta name="claude:search" content="Site de présentation de la marque de mode Jelaba, en français. On y choisit une culture pour changer le tissu du vêtement dessiné, on lit le manifeste, les projets technologiques et l'offre pour les couturiers. Aplats bleu Majorelle et jaune citron, grande robe à capuche illustrée. Aussi : vitrine, page d'accueil, landing page.">
+<meta name="description" content="Jelaba crée des vêtements modernes, centrés sur Jésus, qui honorent la personne qui les porte.">
+<meta property="og:title" content="Jelaba : être humain et fier de l'être">
+<meta property="og:description" content="Des vêtements modernes qui honorent la personne qui les porte.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jelaba-style.github.io/">
+<meta property="og:image" content="https://jelaba-style.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jelaba-style.github.io/">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/reem-kufi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Velours kuba, Congo -->
+    <pattern id="t-kuba" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="#17153f"/>
+      <path d="M32 2 62 32 32 62 2 32ZM32 14 50 32 32 50 14 32Z" fill="none" stroke="#fff" stroke-width="4"/>
+      <path d="M32 25 39 32 32 39 25 32Z" fill="#d63b2a"/>
+      <path d="M0-12 12 0 0 12-12 0ZM64-12 76 0 64 12 52 0ZM0 52 12 64 0 76-12 64ZM64 52 76 64 64 76 52 64Z" fill="#d63b2a"/>
+    </pattern>
+    <!-- Tissage sadou, péninsule Arabique -->
+    <pattern id="t-sadou" width="48" height="112" patternUnits="userSpaceOnUse">
+      <rect width="48" height="112" fill="#d63b2a"/>
+      <path d="M0 8h48v6H0zM0 58h48v6H0z" fill="#17153f"/>
+      <path d="M0 14h48v44H0z" fill="#fff"/>
+      <path d="M0 58 24 14 48 58Z" fill="#17153f"/>
+      <path d="M12 58 24 36 36 58Z" fill="#fff"/>
+      <path d="M0 76h48v4H0zM0 100h48v4H0z" fill="#fff"/>
+      <path d="M0 90 12 82 24 90 12 98ZM24 90 36 82 48 90 36 98Z" fill="#17153f"/>
+    </pattern>
+    <!-- Asanoha, Japon -->
+    <pattern id="t-asanoha" width="60" height="103.92" patternUnits="userSpaceOnUse">
+      <rect width="60" height="104" fill="#2b31c4"/>
+      <path d="M-30 17.32L0 0M-30 17.32L-30 51.96M0 0L-30 51.96M0 34.64L0 0M0 34.64L-30 51.96M0 34.64L30 51.96M0 0L60 0M0 0L30 51.96M60 0L30 51.96M30 17.32L0 0M30 17.32L60 0M30 17.32L30 51.96M60 34.64L60 0M60 34.64L30 51.96M60 34.64L90 51.96M60 0L90 51.96M-30 51.96L30 51.96M-30 51.96L0 103.9M30 51.96L0 103.9M0 69.28L-30 51.96M0 69.28L30 51.96M0 69.28L0 103.9M30 86.6L30 51.96M30 86.6L0 103.9M30 86.6L60 103.9M30 51.96L90 51.96M30 51.96L60 103.9M90 51.96L60 103.9M60 69.28L30 51.96M60 69.28L90 51.96M60 69.28L60 103.9" fill="none" stroke="#fff" stroke-width="2.2"/>
+    </pattern>
+    <!-- Patchwork, Amériques -->
+    <pattern id="t-patchwork" width="96" height="96" patternUnits="userSpaceOnUse">
+      <rect width="96" height="96" fill="#fff"/>
+      <path d="M0 0h32v32H0zM64 0h32v32H64zM0 64h32v32H0zM64 64h32v32H64z" fill="#2b31c4"/>
+      <path d="M32 0 48 16 64 0ZM32 32 48 16 64 32ZM32 64 48 80 64 64ZM32 96 48 80 64 96ZM0 32 16 48 0 64ZM32 32 16 48 32 64ZM64 32 80 48 64 64ZM96 32 80 48 96 64Z" fill="#d63b2a"/>
+      <path d="M32 32h32v32H32z" fill="#17153f"/>
+    </pattern>
+    <!-- Tartan, Europe -->
+    <pattern id="t-tartan" width="96" height="96" patternUnits="userSpaceOnUse">
+      <rect width="96" height="96" fill="#0c6350"/>
+      <path d="M0 0h34v96H0z" fill="#17153f" opacity=".62"/>
+      <path d="M0 0h96v34H0z" fill="#17153f" opacity=".62"/>
+      <path d="M15 0h4v96h-4zM0 15h96v4H0z" fill="#fff" opacity=".85"/>
+      <path d="M62 0h6v96h-6zM0 62h96v6H0z" fill="#d63b2a"/>
+    </pattern>
+    <clipPath id="c-corps"><path d="M230 128C208 142 200 168 198 204L140 716Q300 750 460 716L402 204C400 168 392 142 370 128L332 122 300 232 268 122Z"/></clipPath>
+    <clipPath id="c-manche"><path d="M232 126C200 132 182 156 178 190L172 468Q214 484 262 470L268 230Z"/></clipPath>
+    <g id="manche">
+      <g clip-path="url(#c-manche)">
+        <rect class="pan" x="150" y="110" width="130" height="390" fill="url(#t-tartan)"/>
+        <path d="M250 110h30v390h-30z" fill="#17153f" opacity=".28"/>
+        <path d="M206 210 196 490h14z" fill="#17153f" opacity=".22"/>
+        <path d="M150 448h130v40H150z" fill="#fff"/><path d="M150 455h130v5H150z" fill="#2b31c4"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+<header>
+  <a class="logo" href="#haut">Jelaba</a>
+  <nav aria-label="Navigation principale">
+    <a href="#manifeste">Manifeste</a>
+    <a href="#technologie">Technologie</a>
+    <a href="#couturiers">Couturiers et maisons</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="contenu">
+<section class="hero" id="haut">
+  <div class="dire">
+    <h1><span id="qui" aria-live="polite">Être humain</span> et fier de l’être</h1>
+    <p class="intro">Jelaba crée des vêtements modernes qui honorent la personne qui les porte. Centrée sur Jésus, ouverte à chaque peuple.</p>
+    <div class="choix" role="group" aria-label="Choisir une variante">
+      <button type="button" data-v="humain" aria-pressed="true">Être humain</button>
+      <button type="button" data-v="kuba" aria-pressed="false">aFricain</button>
+      <button type="button" data-v="sadou" aria-pressed="false">aRabe</button>
+      <button type="button" data-v="asanoha" aria-pressed="false">aSiatique</button>
+      <button type="button" data-v="patchwork" aria-pressed="false">aMéricain</button>
+      <button type="button" data-v="tartan" aria-pressed="false">eUropéen</button>
+    </div>
+  </div>
+  <figure>
+    <svg id="robe" viewBox="40 0 520 770" role="img" aria-label="Dessin d’une longue robe à capuche, coupée dans le tissu choisi">
+      <path d="M118 742Q300 772 500 738L470 712H140Z" fill="#17153f" opacity=".2"/>
+      <!-- capuche -->
+      <path d="M226 134C222 92 262 52 304 14 338 52 378 92 374 134L332 150H268Z" fill="#fff"/>
+      <path d="M304 14C338 52 378 92 374 134L332 150C346 104 330 60 304 14Z" fill="#17153f" opacity=".16"/>
+      <path d="M252 134C254 104 276 84 301 62 326 84 346 104 348 134L300 240Z" fill="#17153f"/>
+      <path d="M252 134C254 104 276 84 301 62" fill="none" stroke="#2b31c4" stroke-width="5"/>
+      <use href="#manche" transform="rotate(20 232 130)"/>
+      <use href="#manche" transform="translate(600) scale(-1 1) rotate(20 232 130)"/>
+      <g clip-path="url(#c-corps)">
+        <rect class="pan" x="130" y="110" width="94" height="640" fill="url(#t-kuba)"/>
+        <rect class="pan" x="223" y="110" width="52" height="640" fill="url(#t-sadou)"/>
+        <rect class="pan" x="274" y="110" width="52" height="640" fill="url(#t-asanoha)"/>
+        <rect class="pan" x="325" y="110" width="52" height="640" fill="url(#t-patchwork)"/>
+        <rect class="pan" x="376" y="110" width="94" height="640" fill="url(#t-tartan)"/>
+        <path d="M392 110 420 750H480V110Z" fill="#17153f" opacity=".3"/>
+        <path d="M232 330 186 750H214Z" fill="#17153f" opacity=".26"/>
+        <path d="M352 380 372 750H346Z" fill="#17153f" opacity=".26"/>
+        <path d="M206 190 162 750H150V190Z" fill="#fff" opacity=".22"/>
+        <path d="M130 698Q300 732 470 698V760H130Z" fill="#fff"/>
+      </g>
+      <!-- passementerie -->
+      <path d="M268 122 300 232 332 122" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round"/>
+      <path d="M268 122 300 232 332 122" fill="none" stroke="#2b31c4" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M290 226h20v262l-10 14-10-14z" fill="#fff"/>
+      <g id="boutons" fill="#2b31c4"></g>
+    </svg>
+    <figcaption id="tissu">Cinq tissus, une seule coupe. Dessin d’illustration.</figcaption>
+  </figure>
+</section>
+
+<section class="manifeste" id="manifeste">
+  <h2>Le vêtement passe. La personne reste.</h2>
+  <div class="cols">
+    <div>
+      <p>La mode montre souvent le corps avant de montrer quelqu’un. Nous faisons le chemin inverse : nous partons de la personne, puis nous dessinons ce qui la met en valeur.</p>
+      <p>Nos pièces ne sont pas des vêtements religieux. Elles sont modernes, soignées, faites pour la ville, le travail et la fête. Nos valeurs chrétiennes sont dans la coupe, dès le premier trait.</p>
+    </div>
+    <blockquote>
+      <p>Dieu créa l’homme à son image, il le créa à l’image de Dieu, il créa l’homme et la femme.</p>
+      <cite>Genèse 1.27, Louis Segond 1910</cite>
+    </blockquote>
+  </div>
+  <h3>Trois questions posées à chaque modèle</h3>
+  <dl>
+    <div><dt>Pudeur</dt><dd>Peut-on marcher, s’asseoir, danser et prier avec, sans y penser ?</dd></div>
+    <div><dt>Dignité</dt><dd>Voit-on d’abord un visage, une allure, quelqu’un ?</dd></div>
+    <div><dt>Honneur</dt><dd>La personne qui le porte y reconnaît-elle son histoire et son peuple ?</dd></div>
+  </dl>
+</section>
+
+<section class="techno" id="technologie">
+  <div class="tete">
+    <h2>Une entreprise de technologie, au service de l’habit</h2>
+    <p>Nous préparons des outils pour choisir, mesurer et commander un vêtement plus simplement. Ils ne sont pas encore disponibles.</p>
+  </div>
+  <div class="mesures">
+    <div>
+      <h3>Vos mesures vous suivent</h3>
+      <p>Changer de couturier, c’est tout reprendre à zéro, même deux jours après la dernière prise de mesures. Avec Jelaba, elles seront relevées par la caméra et gardées dans votre profil.</p>
+      <p>Vous désignerez vos maisons de confiance. Elles seules verront vos mesures et pourront les mettre à jour. Vous retirerez l’accès quand vous voudrez.</p>
+    </div>
+    <div class="profil">
+      <h4>Mes mesures</h4>
+      <ul class="cotes">
+        <li><span>Épaules</span><b>44 cm</b></li>
+        <li><span>Poitrine</span><b>98 cm</b></li>
+        <li><span>Taille</span><b>84 cm</b></li>
+        <li><span>Bras</span><b>62 cm</b></li>
+      </ul>
+      <h4>Mes maisons de confiance</h4>
+      <div id="maisons">
+        <button type="button" role="switch" aria-checked="true" id="m-a"><span>Couturier A<small>Voit et met à jour vos mesures</small></span><i></i></button>
+        <button type="button" role="switch" aria-checked="false" id="m-b"><span>Couturier B<small>Ne voit rien</small></span><i></i></button>
+      </div>
+      <p class="note">Maquette avec des chiffres d’exemple. Touchez un nom pour changer l’accès.</p>
+    </div>
+  </div>
+  <div class="essai">
+    <h3>Essayer avant de commander</h3>
+    <p>L’essayage virtuel montrera le vêtement sur votre propre photo. Il est prévu dans la première version de la boutique, sur le web, sur mobile et sur ordinateur.</p>
+  </div>
+</section>
+
+<section class="couturiers" id="couturiers">
+  <h2>Couturiers et maisons, ouvrez votre boutique sans bâtir une plateforme</h2>
+  <div class="cols">
+    <p>Jelaba Style Platform donnera à chaque créateur sa boutique en ligne, avec des agents d’intelligence artificielle pour aider à la tenir. De l’atelier de quartier à la grande maison.</p>
+    <ul>
+      <li><b>Exposer</b> vos modèles dans une vitrine à votre nom</li>
+      <li><b>Recevoir</b> les mesures que vos clients acceptent de partager</li>
+      <li><b>Gérer</b> vos commandes et votre activité au même endroit</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <h2>Écrivons la suite ensemble</h2>
+    <p>Vous cousez, vous tissez, vous dirigez une maison, ou vous voulez porter Jelaba ? Parlons-nous.</p>
+    <p id="adresse">Notre adresse de contact arrive bientôt.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg class="lisiere" aria-hidden="true" preserveAspectRatio="none">
+    <rect x="0" width="20.1%" height="100%" fill="url(#t-kuba)"/><rect x="20%" width="20.1%" height="100%" fill="url(#t-sadou)"/><rect x="40%" width="20.1%" height="100%" fill="url(#t-asanoha)"/><rect x="60%" width="20.1%" height="100%" fill="url(#t-patchwork)"/><rect x="80%" width="20.1%" height="100%" fill="url(#t-tartan)"/>
+  </svg>
+  <div><a class="logo" href="#haut">Jelaba</a><span>Être humain et fier de l’être.</span></div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

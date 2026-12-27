@@ -1,0 +1,116 @@
+@font-face{font-family:"Reem Kufi";src:url(../fonts/reem-kufi.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(../fonts/albert-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{
+  color-scheme:light dark;
+  --bleu:#2b31c4;      /* bleu Majorelle : fond principal */
+  --citron:#f5d33c;    /* jaune citron : second fond */
+  --encre:#17153f;
+  --rouge:#d63b2a;
+  --fond:light-dark(#fff,#121031);
+  --texte:light-dark(#17153f,#f3f2ff);
+  --filet:light-dark(#17153f,#7d7bb5);
+  --titre:"Reem Kufi","Century Gothic",sans-serif;
+  --marge:max(5vw,20px);
+  --haut:clamp(56px,8vw,112px);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,dl,dd,ul,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,h3,dt{font-family:var(--titre);font-weight:500;line-height:1.08;word-spacing:.12em;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px)}
+h3{font-size:clamp(25px,2.6vw,34px)}
+p{max-width:62ch;text-wrap:pretty}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.saut{position:absolute;left:-999px;z-index:9;background:#fff;color:var(--encre);padding:12px}
+.saut:focus{left:8px;top:8px}
+
+main>section:not(.hero){padding:var(--haut) var(--marge)}
+main>section>*{max-width:1240px;margin-inline:auto}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);margin-top:clamp(28px,4vw,56px)}
+p+p{margin-top:1em}
+
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 var(--marge);background:var(--bleu);color:#fff}
+.logo{font:600 27px/64px var(--titre);text-decoration:none}
+nav{display:flex;gap:clamp(16px,2.4vw,36px)}
+nav a{line-height:64px;text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+.hero{display:grid;grid-template-columns:1.12fr 1fr;min-height:min(calc(100svh - 64px),820px);background:var(--bleu);color:#fff}
+.hero>*{margin:0;max-width:none}
+.dire{display:flex;flex-direction:column;justify-content:center;gap:clamp(20px,3vw,34px);padding:40px clamp(20px,4vw,64px) 40px max(var(--marge),calc((100vw - 1240px)/2))}
+h1{font-size:clamp(44px,6.3vw,92px);line-height:1;min-height:3em;display:flex;flex-direction:column;justify-content:flex-end}
+.intro{font-size:clamp(17px,1.5vw,20px);max-width:44ch}
+.choix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:480px}
+.choix button{min-height:46px;padding:0 6px;border:2px solid #fff;background:none;border-radius:0}
+.choix button:hover{background:#ffffff26}
+.choix button[aria-pressed=true]{background:var(--citron);border-color:var(--citron);color:var(--encre);font-weight:600}
+.hero figure{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px 16px 18px;background:var(--citron);color:var(--encre)}
+#robe{display:block;width:100%;height:min(calc(100svh - 150px),710px)}
+figcaption{font-size:15px;text-align:center}
+
+.manifeste blockquote{word-spacing:.12em;font:500 clamp(23px,2.3vw,30px)/1.3 var(--titre)}
+cite{display:block;margin-top:14px;font:15px/1.5 "Albert Sans",sans-serif}
+.manifeste h3{margin-top:var(--haut)}
+dl{margin-top:26px!important}
+dl div{display:grid;grid-template-columns:1fr 2fr;gap:8px 32px;align-items:baseline;padding:22px 0;border-top:2px solid var(--filet)}
+dt{font-size:clamp(30px,3.6vw,46px);color:light-dark(var(--bleu),var(--citron))}
+dd{font-size:clamp(18px,1.7vw,22px);line-height:1.45}
+
+.techno{background:var(--bleu);color:#fff}
+.tete h2{max-width:17ch}
+.tete p{margin-top:22px;font-size:19px}
+.mesures{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center;margin-top:clamp(40px,6vw,80px)!important}
+.mesures h3{margin-bottom:18px}
+.profil{background:#fff;color:var(--encre);padding:clamp(20px,3vw,36px);border-radius:22px;color-scheme:light}
+h4{font:600 17px/1.4 "Albert Sans",sans-serif}
+.cotes{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:8px 0 26px}
+.cotes li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px solid #c9c8e0}
+.cotes b{font:600 20px var(--titre);white-space:nowrap}
+#maisons button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:16px;min-height:62px;padding:8px 0;border:0;border-bottom:1px solid #c9c8e0;background:none;text-align:left}
+#maisons small{display:block;font-size:14px;line-height:1.4}
+#maisons i{flex:none;width:52px;height:30px;border-radius:15px;background:#85839f;padding:4px;transition:background .15s}
+#maisons i::after{content:"";display:block;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .15s}
+#maisons [aria-checked=true] i{background:var(--bleu)}
+#maisons [aria-checked=true] i::after{transform:translateX(22px)}
+.note{margin-top:14px;font-size:14px;line-height:1.45}
+.essai{display:grid;grid-template-columns:1fr 1fr;gap:16px clamp(32px,6vw,96px);margin-top:clamp(44px,6vw,80px)!important;padding-top:clamp(28px,3vw,40px);border-top:2px solid #fff}
+
+.couturiers{background:var(--citron);color:var(--encre)}
+.couturiers h2{max-width:1240px}
+.couturiers .cols>p{font-size:19px}
+.couturiers li{padding:16px 0;border-top:2px solid var(--encre);font-size:19px;line-height:1.4}
+.couturiers li b{font:600 25px var(--titre);margin-right:4px}
+
+.contact>div{display:grid;gap:18px}
+.contact p{margin:0;font-size:19px}
+#adresse{font-weight:600}
+#adresse a{text-underline-offset:5px}
+
+footer{background:var(--encre);color:#fff}
+.lisiere{display:block;width:100%;height:72px}
+footer div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:18px var(--marge)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .dire{padding:34px var(--marge) 30px}
+  h1{min-height:0;font-size:clamp(44px,12.4vw,84px)}
+  #robe{height:min(118vw,620px)}
+  .cols,.mesures,.essai{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  header{flex-direction:column;align-items:stretch;gap:0}
+  .logo{line-height:52px}
+  nav{overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--marge)*-1);padding-inline:var(--marge)}
+  nav a{flex:none;line-height:44px;font-size:16px}
+  html{scroll-padding-top:104px}
+  dl div{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
